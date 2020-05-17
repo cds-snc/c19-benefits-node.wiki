@@ -25,3 +25,59 @@ Where possible, we use questions to divert people away from programs that they a
 12. At each step, give just enough information to help the user decide whether to go to the next step.
 13. Use a tone that is friendly BUT NOT overly familiar, casual or trendy. Avoid humour. Our empathy shows by being gently matter of fact and easy to understand.
 
+## Voice and tone guidance 
+<table>
+  <caption>How voice and tone guidance helps make the service useful, accessible and trustworthy</caption>
+  <tr>
+    <td></td>
+    <th scope="col">Useful</th>
+    <th scope="col">Accessible</th>
+    <th scope="col">Trustworthy</th>
+  </tr>
+  <tr>
+    <th scope="row">What it means</th>
+    <td>Anyone in Canada can use this to find out about financial help.</td>
+    <td>Anyone can understand the questions and information.</td>
+    <td>Reliable source of information with links to other reliable sources.</td>
+  </tr>
+  <tr>
+    <th scope="row">Verbosity</th>
+    <td><p>Just enough words to be clear.</p>
+<p>No adjectives or adverbs except to ensure accuracy.</p></td>
+    <td><p>Easy to understand.</p>
+<p>Just in time information.</p> 
+<p>No legalese.</p>
+<p>No noun strings.</p>
+<p>No jargon.</p></td>
+    <td><p>Friendly but matter of fact.</p>
+<p>Not overly familiar, casual, or trendy.</p></td>
+  </tr>
+<tr>
+    <th scope="row">Grammar</th>
+    <td><p>Simple sentences and phrases.</p>
+<p>Only use rules of grammar as far as they aid clarity.</p>
+<p>Use second person to refer to users.</p></td>
+    <td><p>Use positive contractions like “we’re” and “you’re”.</p> 
+<p>Avoid negative contractions like “can’t” or “won’t”.</p>
+<p>Not fussy: Don’t use “whom”.</p>
+<p>Ok to end a sentence with a preposition.</p></td>
+    <td><p>Complete sentences except for headings, bullets and buttons.</p>
+<p>Use first person plural to refer to government.</p></td>
+  </tr>
+<tr>
+    <th scope="row">Punctuation</th>
+    <td>Just enough punctuation for clarity.</td>
+    <td><p>Use periods at the end of bullets and options to aid people using adaptive technology.</p>
+<p>Use an em-dash in COVID—19 to help people use adaptive technology (a hyphen causes in-browser immersive readers to say “Covid to the power of 19”).</p>
+<p>Use “per” instead of “/” to aid screen readers.</p>
+<p>Avoid parenthetical phrases and footnotes.</p></td>
+    <td>Use Oxford commas.</td>
+  </tr>
+<tr>
+    <th scope="row">Capitalization</th>
+    <td>Sentence case for titles and headings.</td>
+    <td>No acronyms unless we have evidence it’s well understood by the public (e.g. CERB is well-known now).</td>
+    <td>Official names are capitalized.
+</td>
+  </tr>
+</table>
