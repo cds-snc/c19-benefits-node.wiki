@@ -2,7 +2,7 @@ This tool is really about helping people sort through all the information and an
 
 This is not a tool for persuasion or political spin. It’s to help people find information they need in a crisis. Throughout the tool we focus on facts and clarity. 
 
-**For each result we display, the goal is to highlight: **
+## For each result we display, the goal is to highlight: 
 * How much money they could get or save.
 * When they can expect to receive it.
 * How frequently they’ll receive money if it’s more than once.
